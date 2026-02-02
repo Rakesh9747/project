@@ -7,6 +7,22 @@
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
+<style>
+.floating-wa{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:white;
+  padding:15px 18px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+  box-shadow:0 4px 10px rgba(0,0,0,0.3);
+  z-index:999;
+}
+</style>
+
 <script>
 const projects = {
 
@@ -25,115 +41,115 @@ desc:"A software solution to automate automobile service center operations inclu
 str003:{
 title:"Online Grocery Management System",
 tech:"Python",
-desc:"A system designed to automate grocery store operations such as stock management, billing, and customer handling, replacing manual record keeping with a digital solution."
+desc:"A system designed to automate grocery store operations such as stock management, billing, and customer handling."
 },
 
 str004:{
 title:"Event Management System",
 tech:"Python, Web",
-desc:"A web-based application that simplifies planning and managing events, including registration, scheduling, venue management, and automated notifications."
+desc:"A web-based application that simplifies planning and managing events, including registration, scheduling, venue management, and notifications."
 },
 
 str005:{
 title:"Hostel Help Desk System",
 tech:"Python, Web",
-desc:"An online complaint and service request platform for hostel students to report issues related to facilities and track resolution status efficiently."
+desc:"An online complaint and service request platform for hostel students to report issues and track resolution."
 },
 
 str006:{
 title:"Doctor Appointment Booking System",
 tech:"Python, Django",
-desc:"A secure healthcare management system enabling patients to book appointments, doctors to manage treatments, and admins to oversee hospital operations."
+desc:"A secure healthcare system enabling patients to book appointments, doctors to manage treatments, and admins to oversee hospital operations."
 },
 
 str007:{
 title:"Quiz Questor",
 tech:"Python",
-desc:"An automated quiz creation and evaluation system with real-time results, leaderboard rankings, and secure performance tracking."
+desc:"An automated quiz creation and evaluation system with real-time results and leaderboard rankings."
 },
 
 str008:{
 title:"TravelEazy",
 tech:"Python, Web",
-desc:"A travel planning web application integrating machine learning to personalize destinations, manage bookings, and improve user travel experience."
+desc:"A travel planning web application to manage destinations and improve user travel experience."
 },
 
 str009:{
 title:"Quick Fix – Home Services",
 tech:"Python, Web",
-desc:"A platform connecting users with skilled home service technicians, featuring service booking, technician management, and feedback systems."
+desc:"A platform connecting users with skilled home service technicians."
 },
 
 str010:{
 title:"Matrimony Site using Python",
 tech:"Python, Web",
-desc:"An online matchmaking platform providing secure profile creation, partner search, and communication features for brides and grooms."
+desc:"An online matchmaking platform providing secure profile creation and partner search."
 },
 
 str011:{
 title:"CodeGeeks Online Learning Platform",
 tech:"Python, Web",
-desc:"An e-learning platform offering coding courses, quizzes, assignments, progress tracking, and instructor–student interaction."
+desc:"An e-learning platform offering coding courses, quizzes, assignments, and progress tracking."
 },
 
 str012:{
 title:"Campus Lost & Found Management System",
 tech:"Python, Web",
-desc:"A secure system to report, search, verify, and claim lost items on campus with admin validation and fraud prevention mechanisms."
+desc:"A secure system to report, search, verify, and claim lost items on campus."
 },
 
 str013:{
 title:"ProctoGuard Online Exam Monitoring",
 tech:"Python, ML",
-desc:"An online exam proctoring system using face recognition and activity tracking to ensure exam integrity in remote assessments."
+desc:"An online exam proctoring system using face recognition and activity tracking."
 },
 
 str014:{
 title:"Freelancing Marketing System",
 tech:"Python, Web",
-desc:"A platform enabling freelancers and clients to connect, post projects, submit proposals, and manage work requests securely."
+desc:"A platform enabling freelancers and clients to connect and manage projects."
 },
 
 str015:{
 title:"Online Movie Ticket Booking System",
 tech:"Python, Web",
-desc:"A web application allowing users to browse movies, select seats, make secure payments, and manage bookings efficiently."
+desc:"A web application allowing users to browse movies, select seats, and manage bookings."
 },
 
 str016:{
 title:"Fit-Tracking Management System",
 tech:"Python, Web",
-desc:"A fitness management platform that tracks workouts, provides analytics, manages gym memberships, and supports virtual training."
+desc:"A fitness management platform that tracks workouts and manages gym memberships."
 },
 
 str017:{
 title:"Job Portal System",
 tech:"Python, Web",
-desc:"A recruitment platform connecting job seekers and employers with job postings, resume uploads, applications, and recruitment management."
+desc:"A recruitment platform connecting job seekers and employers."
 },
 
 str018:{
 title:"Online Turf Booking System",
 tech:"Python, Web",
-desc:"A booking platform for sports turfs offering real-time availability, role-based access, payments, and automated notifications."
+desc:"A booking platform for sports turfs offering real-time availability."
 },
 
 str019:{
 title:"AuctionSphere Web Application",
 tech:"Python, Web",
-desc:"A secure online auction platform with bidding, real-time interactions, admin moderation, and fraud prevention."
+desc:"A secure online auction platform with bidding and admin moderation."
 },
 
 str020:{
 title:"MeetUp Appointment Booking System",
 tech:"Python, Web",
-desc:"An appointment scheduling system for educational institutions enabling easy meeting booking between students and teachers."
+desc:"An appointment scheduling system for educational institutions."
 },
 
 str021:{
 title:"ML Based Ovarian Cancer Prediction System",
 tech:"Python, Machine Learning",
-desc:"A medical decision-support system using supervised machine learning to predict ovarian cancer risk and generate downloadable reports."
+desc:"A medical system using machine learning to predict ovarian cancer risk."
 }
 
 };
@@ -159,6 +175,7 @@ document.getElementById("wa").href =
 <h3 id="title"></h3>
 <p><b>Technology:</b> <span id="tech"></span></p>
 <p id="desc"></p>
+
 <hr>
 
 <h5>📦 What We Provide</h5>
@@ -169,18 +186,13 @@ document.getElementById("wa").href =
   <li>🔁 3 Free Reviews / Modifications</li>
 </ul>
 
-
 <a id="wa" class="btn btn-success">Message on WhatsApp</a>
 <a href="index.html" class="btn btn-secondary ms-2">Back</a>
 </div>
 </div>
 
-<!-- FLOATING WHATSAPP ICON -->
-<a href="https://wa.me/919347692067"
-style="position:fixed;bottom:20px;right:20px;">
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
-width="60">
-</a>
+<!-- SAFE FLOATING WHATSAPP -->
+<a href="https://wa.me/919347692067" class="floating-wa">💬</a>
 
 </body>
 </html>
