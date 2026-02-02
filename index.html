@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MCA Projects | Available</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#f4f6f9;
+}
+.card{
+  border:none;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+.badge{
+  background:#0d6efd;
+}
+</style>
+
+<script>
+function searchProjects(){
+  let input = document.getElementById("search").value.toLowerCase();
+  let cards = document.getElementsByClassName("project-card");
+  for(let i=0;i<cards.length;i++){
+    let text = cards[i].innerText.toLowerCase();
+    cards[i].style.display = text.includes(input) ? "block" : "none";
+  }
+}
+</script>
+</head>
+
+<body>
+
+<div class="container mt-4">
+<h2 class="text-center mb-2">Available MCA Projects (2025–2026)</h2>
+<p class="text-center text-muted mb-4">Search & click to view full project details</p>
+
+<input id="search" onkeyup="searchProjects()" class="form-control mb-4"
+placeholder="Search project title, technology, domain...">
+
+<div class="row">
+
+<!-- STR001 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR001</span>
+<h5>Smart Institution Detection</h5>
+<p class="text-muted">Python | Machine Learning</p>
+<a href="project.html?id=str001" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR002 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR002</span>
+<h5>Vehicle Service Management System</h5>
+<p class="text-muted">Python</p>
+<a href="project.html?id=str002" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR003 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR003</span>
+<h5>Online Grocery Management System</h5>
+<p class="text-muted">Python</p>
+<a href="project.html?id=str003" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR004 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR004</span>
+<h5>Event Management System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str004" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR005 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR005</span>
+<h5>Hostel Help Desk System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str005" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR006 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR006</span>
+<h5>Doctor Appointment Booking System</h5>
+<p class="text-muted">Python | Django</p>
+<a href="project.html?id=str006" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR007 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR007</span>
+<h5>Quiz Questor</h5>
+<p class="text-muted">Python</p>
+<a href="project.html?id=str007" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR008 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR008</span>
+<h5>TravelEazy</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str008" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR009 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR009</span>
+<h5>Quick Fix – Home Services</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str009" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR010 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR010</span>
+<h5>Matrimony Site using Python</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str010" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR011 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR011</span>
+<h5>CodeGeeks Online Learning Platform</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str011" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR012 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR012</span>
+<h5>Campus Lost & Found System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str012" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR013 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR013</span>
+<h5>ProctoGuard Exam Monitoring</h5>
+<p class="text-muted">Python | ML</p>
+<a href="project.html?id=str013" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR014 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR014</span>
+<h5>Freelancing Marketing System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str014" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR015 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR015</span>
+<h5>Online Movie Ticket Booking</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str015" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR016 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR016</span>
+<h5>Fit-Tracking Management System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str016" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR017 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR017</span>
+<h5>Job Portal System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str017" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR018 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR018</span>
+<h5>Online Turf Booking System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str018" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR019 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR019</span>
+<h5>AuctionSphere Web Application</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str019" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR020 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR020</span>
+<h5>MeetUp Appointment Booking System</h5>
+<p class="text-muted">Python | Web</p>
+<a href="project.html?id=str020" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+<!-- STR021 -->
+<div class="col-md-4 project-card mb-4">
+<div class="card p-3">
+<span class="badge mb-2">STR021</span>
+<h5>ML Based Ovarian Cancer Prediction</h5>
+<p class="text-muted">Python | Machine Learning</p>
+<a href="project.html?id=str021" class="btn btn-primary w-100">View Details</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919347692067"
+style="position:fixed;bottom:20px;right:20px;">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="60">
+</a>
+
+</body>
+</html>
